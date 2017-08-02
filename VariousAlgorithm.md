@@ -39,7 +39,7 @@ For my educating, and for all beginners studying algorithms to help understandin
 - ElGamal
 
 
-
+-----
 Quote from [wikipedia](https://en.wikipedia.org/wiki/List_of_algorithms)
 I plan to add 
 
